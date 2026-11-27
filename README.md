@@ -1,4 +1,4 @@
-# Quartenion
+# Fernando Lanzarot Facio - Quartenion
 
 Estudié Ingeniería Informática en la Universidad de Granada, y aquí están los proyectos que he ido haciendo durante la carrera.
 
