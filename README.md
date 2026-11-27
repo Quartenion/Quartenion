@@ -1,8 +1,8 @@
-# Fernando Lanzarot Facio - Quartenion
+# Fernando Lanzarot Facio
 
 Estudié Ingeniería Informática en la Universidad de Granada, y aquí están los proyectos que he ido haciendo durante la carrera.
 
-## 🎓 UGR
+## UGR
 
 ### Año 3
 
